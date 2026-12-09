@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &mdash; Cranfield Space Centre</title>
+<meta name="description" content="Contact the Cranfield Space Centre: general enquiries, address, social channels and enquiry form.">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#E12726">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Cranfield Space Centre — home">
+      <img class="wordmark" src="assets/logo-onred.svg" alt="Cranfield Space Centre">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="navLinks">
+      <a href="about.html" class="">About</a>
+      <a href="research.html" class="">Research</a>
+      <a href="study.html" class="">Study</a>
+      <a href="people.html" class="">People</a>
+      <a href="facilities.html" class="">Facilities</a>
+      <a href="business.html" class="">Business</a>
+      <a href="news.html" class="">News</a>
+      <a href="publications.html" class="">Publications</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="plain-head">
+  <div class="wrap">
+    <div class="breadcrumb breadcrumb-light"><a href="index.html">Home</a> / Contact</div>
+    <h1>Contact the Cranfield Space Centre</h1>
+    <p>Tell us your area of interest and we will put you in touch with the most relevant member of staff.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="tile-grid three" style="margin-bottom:60px;">
+      <div class="tile">
+        <div class="n">General enquiries</div>
+        <h3>Email and phone</h3>
+        <p style="margin-bottom:6px;">Email the Centre Director</p>
+        <a class="email-img" id="directorEmail" title="Email the Centre Director">
+          <img src="assets/images/email-director.svg" alt="Paul dot Febvre at cranfield dot ac dot uk" width="300">
+        </a>
+        <p style="margin-top:10px;">Tel +44 (0)1234 750111</p>
+        <p style="margin-top:12px;">For research collaboration, business engagement or media enquiries, please say which area you are interested in.</p>
+      </div>
+      <div class="tile">
+        <div class="n">Find us</div>
+        <h3>Cranfield campus</h3>
+        <p>Cranfield Space Centre<br>
+           Faculty of Engineering and Applied Sciences<br>
+           Cranfield University<br>
+           College Road, Cranfield<br>
+           Bedfordshire MK43 0AL, United Kingdom</p>
+        <a class="link" href="https://www.cranfield.ac.uk/about/how-to-find-cranfield" target="_blank" rel="noopener">How to get here &rarr;</a>
+      </div>
+      <div class="tile">
+        <div class="n">Follow us</div>
+        <h3>Channels</h3>
+        <p>Centre news, events and research updates.</p>
+        <div style="display:flex; flex-direction:column; gap:10px; margin-top:16px; align-items:flex-start;">
+          <a href="https://www.linkedin.com/company/cranfield-university" target="_blank" rel="noopener" class="btn btn-navy btn-sm">LinkedIn &rarr;</a>
+          <a href="https://twitter.com/CranfieldUni" target="_blank" rel="noopener" class="btn btn-navy btn-sm">X / Twitter &rarr;</a>
+          <a href="https://www.youtube.com/user/CranfieldUni" target="_blank" rel="noopener" class="btn btn-navy btn-sm">YouTube &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div class="eyebrow mono"><span class="dash"></span>Send us a message</div>
+      <h2>Get in touch directly.</h2>
+    </div>
+    <form class="form-card" onsubmit="return false;">
+      <div class="field">
+        <label for="cf-name">Name</label>
+        <input id="cf-name" type="text" placeholder="Your full name">
+      </div>
+      <div class="field">
+        <label for="cf-email">Email</label>
+        <input id="cf-email" type="email" placeholder="your@email.com">
+      </div>
+      <div class="field">
+        <label for="cf-org">Organisation</label>
+        <input id="cf-org" type="text" placeholder="Your organisation, if applicable">
+      </div>
+      <div class="field">
+        <label for="cf-area">Area of interest</label>
+        <select id="cf-area">
+          <option>Research collaboration</option>
+          <option>MSc / PhD study</option>
+          <option>Business engagement</option>
+          <option>Facilities access</option>
+          <option>Media / press</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cf-msg">Message</label>
+        <textarea id="cf-msg" rows="5" placeholder="Tell us about your enquiry..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Send message &rarr;</button>
+      <p style="color:var(--graphite); font-size:0.78rem; margin:14px 0 0;">This form is a front-end placeholder &mdash; connect it to your form handler before going live.</p>
+    </form>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <a class="footer-mark" href="index.html" aria-label="Cranfield Space Centre — home">
+      <img src="assets/logo-white.svg" alt="Cranfield Space Centre">
+    </a>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Study</h4>
+        <ul>
+          <li><a href="study.html">Astronautics &amp; Space Engineering MSc</a></li>
+          <li><a href="study.html#structure">Course structure</a></li>
+          <li><a href="study.html#phd">Research degrees</a></li>
+          <li><a href="https://www.cranfield.ac.uk/funding" target="_blank" rel="noopener">Funding &amp; scholarships</a></li>
+          <li><a href="https://www.cranfield.ac.uk/events/open-day" target="_blank" rel="noopener">Open days</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Research</h4>
+        <ul>
+          <li><a href="research.html">All research areas</a></li>
+          <li><a href="research.html#robotics">Robotics</a></li>
+          <li><a href="research.html#propulsion">Propulsion</a></li>
+          <li><a href="research.html#ssa">Space Situational Awareness</a></li>
+          <li><a href="research.html#satcoms">Satellite Communications</a></li>
+          <li><a href="publications.html">Publications</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Information for</h4>
+        <ul>
+          <li><a href="business.html">Industry &amp; business</a></li>
+          <li><a href="people.html">Our people</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="news.html">News &amp; events</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Cranfield University</h4>
+        <ul>
+          <li><a href="https://www.cranfield.ac.uk" target="_blank" rel="noopener">cranfield.ac.uk</a></li>
+          <li><a href="https://www.cranfield.ac.uk/about" target="_blank" rel="noopener">About Cranfield</a></li>
+          <li><a href="https://www.cranfield.ac.uk/about/working-at-cranfield" target="_blank" rel="noopener">Work with us</a></li>
+          <li><a href="https://www.cranfield.ac.uk/governance-and-policies/policies-and-regulations/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href="#">Accessibility</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Cookies</a>
+      <a href="#">Disclaimer</a>
+      <span class="copy">&copy; Cranfield University, College Road, Cranfield MK43 0AL, UK &middot; +44 (0)1234 750111</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('navToggle');
+  var hdr = document.querySelector('header.site');
+  if (!btn || !hdr) return;
+  btn.addEventListener('click', function(){
+    var open = hdr.classList.toggle('menu-open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  // close when a link is chosen, and whenever we leave mobile width
+  hdr.addEventListener('click', function(e){
+    if (e.target.closest('nav.links a')) {
+      hdr.classList.remove('menu-open');
+      btn.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize', function(){
+    if (window.innerWidth > 680) {
+      hdr.classList.remove('menu-open');
+      btn.setAttribute('aria-expanded','false');
+    }
+  });
+})();
+</script>
+<script>
+(function(){
+  var a = document.getElementById('directorEmail');
+  if (!a) return;
+  var user = ['Paul', 'Febvre'].join('.');
+  var host = ['cranfield', 'ac', 'uk'].join('.');
+  a.setAttribute('href', 'mai' + 'lto:' + user + String.fromCharCode(64) + host);
+})();
+</script>
+</body>
+</html>
